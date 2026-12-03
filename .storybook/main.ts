@@ -16,8 +16,9 @@ const config: StorybookConfig = {
   ],
   "framework": "@storybook/react-vite",
   "staticDirs": ["../public"],
-    features: {
+  features: {
     componentsManifest: true,
+    experimentalReview: true,
   },
 };
 export default config;

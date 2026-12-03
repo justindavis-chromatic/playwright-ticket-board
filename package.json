@@ -12,7 +12,7 @@
     "preview": "vite preview",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
-    "chromatic": "chromatic"
+    "chromatic": "chromatic --config-file 'chromatic.config.json'"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -22,7 +22,7 @@
     "@chromatic-com/storybook": "latest",
     "@storybook/addon-a11y": "^10.6.7",
     "@storybook/addon-docs": "^10.6.7",
-    "@storybook/addon-mcp": "^10.6.7",
+    "@storybook/addon-mcp": "^10.6.10",
     "@storybook/addon-themes": "^10.6.9",
     "@storybook/addon-vitest": "^10.6.7",
     "@storybook/react-vite": "^10.6.7",

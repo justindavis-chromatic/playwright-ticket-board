@@ -1,0 +1,11 @@
+{
+  "$schema": "https://www.chromatic.com/config-file.schema.json",
+  "projectId": "Project:6b0ef13059d1b2a0884e0efe",
+  "storybookBaseDir": ".",
+  "storybookConfigDir": "./.storybook",
+  "storybookBuildDir": "./storybook-static",
+  "onlyChanged": true,
+  "externals": [
+    "src/**/*.css"
+  ]
+}
